@@ -4,6 +4,14 @@ A working community bot, built for a real private group and now available as a c
 
 **Try the live demo:** [Demo group on Telegram](https://t.me/+FzueRlMPhSJjYjIx)
 
+## Example output
+
+![Pricing example](images/pricing.svg)
+
+![Games example](images/games.svg)
+
+![Owner tools example](images/owner-tools.svg)
+
 ## What the bot does
 
 ### Community and engagement
@@ -22,7 +30,7 @@ A working community bot, built for a real private group and now available as a c
 ### Security — the part most bots don't have
 - **Scam watchlist:** known scam accounts are blocklisted by permanent numeric ID. If one joins or posts, it is removed automatically.
 - **Join screening:** every new member is checked for risk signals — brand-new account, ID close to a known scammer's, display name that doesn't match the username, no profile photo, fake-looking name patterns, emoji-only names. Admins get an alert; a human decides. Nobody is auto-banned on a flag alone.
-- **Member checker:** admins can vet any account privately before trusting it, with a clear list of which signals fired and which were clean. Every check is logged.
+- **Member checker:** admins can vet any account privately before trusting it, with account-age estimate, duplicate profile-photo detection, stolen-photo reverse-image steps, and a clear list of which signals fired and which were clean. No face recognition. Every check is logged.
 - **DM safety logger (optional add-on):** with the account owner's permission, a separate private bot watches incoming direct messages for classic scam markers — upfront-payment and gift-card talk, payment-app names, login-code requests, risky file types — and alerts only the owner. It never replies, never marks messages read, and the other person sees nothing. Logs are reviewed and purged on a regular cycle; only flagged material is kept.
 
 ## Case study: a scam ring, caught and documented
