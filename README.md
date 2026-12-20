@@ -15,7 +15,7 @@ A working community bot, built for a real private group and now available as a c
 - Nightly activity digest and a weekly champion
 
 ### Admin tools
-- Analytics: message counts, most active members, growth at a glance
+- Analytics for admins and group owners: message counts, active vs quiet members, 14-day activity trend, member flow (joined / left / removed / net), peak hour, top posters and commands
 - Anti-spam controls and repeat-offense tracking
 - Announcement and rules commands
 
@@ -44,7 +44,7 @@ I build tools for communities I actually run, then harden them against what real
 ## Pricing
 
 - **Basic: $95** — themed bot, ranks, games, rules and welcomes
-- **Standard: $200** — Basic plus meetups, music jukebox and analytics
+- **Standard: $200** — Basic plus meetups, music jukebox and owner analytics
 - **Premium: $250** — Standard plus scam protection, join screening and member checks
 - **Hosting and support: $25/month**
 - Half up front to start, half when your bot is live
