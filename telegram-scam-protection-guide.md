@@ -157,6 +157,16 @@ Usernames and display names can change. **The numeric ID cannot.** Blocklist by 
 - **Bio and birthdate hidden:** Settings → Privacy and Security → set Bio and Date of Birth visibility to **My Contacts** or **Nobody**, so scrapers get no personal details to feed a script. Birthdate fishing is a real tell — nobody legitimate needs it early.
 - **Auto-delete timer as a safety net:** Settings → Privacy and Security → Delete My Account If Away For → **6 months or 1 year**, not 1 month, so a break from the app never wipes your evidence archive.
 
+### Stolen-photo check (reverse image, manual)
+
+1. Save the photo they sent or their profile photo.
+2. Run it through Google Lens, Yandex Images, Bing Visual Search, or TinEye.
+3. Same photo under a different name, on Instagram/OnlyFans/Facebook/a stock site = stolen photo. Screenshot the match.
+4. No match is **not** proof they are real. It only means that exact photo is not indexed.
+5. Never upload private or intimate photos to any search site. Uploaded images can become part of a third-party dataset.
+6. Face-search sites promise identity from a face. Similarity is not proof, and sending faces to random bots leaks who you are investigating. Skip them.
+
+
 ---
 
 *Keep your people safe. No money up front, no codes, no accounts made for strangers — and when in doubt, screenshot it and ask an admin.*
