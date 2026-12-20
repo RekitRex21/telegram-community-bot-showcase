@@ -10,6 +10,7 @@ A working community bot, built for a real private group and now available as a c
 - Themed ranks and a leaderboard that reward active members
 - Meetup RSVPs with reminders
 - A 10-game arcade (dice, slots, trivia-style games and more), playable in the group or inline in any chat
+- A jukebox: song requests with search links, a request queue, now-playing posts with props buttons, and a DJ claim/pass rotation for music nights (the bot runs the queue; the DJ plays the links)
 - Conversation starters, truth-or-dare, would-you-rather, quotes and birthday shout-outs
 - Nightly activity digest and a weekly champion
 
@@ -30,7 +31,7 @@ In December 2026 this system was used to investigate a coordinated set of scam a
 
 - Deposit-scam scripts were documented message by message (explicit photo in the first minute, a price quote, an instant price drop, then a demand for half payment upfront through a payment app or gift card only).
 - Cross-account links were established: one account vouched another into the group, and when the first was exposed, a second account messaged to ask for the exposure to be made to "vanish" — then admitted it builds accounts to sell them.
-- **8 accounts were blocklisted by permanent ID**, the two inside the group were removed with their messages preserved as evidence, and a warning announcement was posted for members.
+- **9 accounts were blocklisted by permanent ID**, the two inside the group were removed with their messages preserved as evidence, and a warning announcement was posted for members.
 - The findings were turned into a shareable investigation report and a 7-page scam-protection guide covering privacy lockdown settings, the script markers to recognize, and the next-wave tactics to watch for (fake support accounts, admin cloning, login-phishing links, malicious files).
 - The lessons were then built into the bot itself: the join screening and member checker above came directly out of this case.
 
@@ -42,10 +43,12 @@ I build tools for communities I actually run, then harden them against what real
 
 ## Pricing
 
-- **Custom themed build: $199** — ranks, games, meetups and admin tools, themed for your community, delivered in 2–3 days
+- **Basic: $95** — themed bot, ranks, games, rules and welcomes
+- **Standard: $200** — Basic plus meetups, music jukebox and analytics
+- **Premium: $250** — Standard plus scam protection, join screening and member checks
 - **Hosting and support: $25/month**
-- 50% deposit to start, balance when your bot is live
-- Security features (scam watchlist, join screening, member checker, DM logger) available as add-ons — ask for a quote
+- Half up front to start, half when your bot is live
+- Payment by Cash App: https://cash.app/$RekitRex
 
 ## Get started
 
