@@ -70,4 +70,4 @@ Join the [demo group](https://t.me/+FzueRlMPhSJjYjIx), try the games and command
 
 A separate bot built on [DinoScan](https://github.com/RekitRex21/Dino_Scan), the open-source scanner for AI agent skills and MCP configs. [DinoScan Guard](https://t.me/DinoScanGuardBot) checks public GitHub repos and files for prompt injection, credential theft, malicious install hooks, and data exfiltration, with line-by-line findings. Static scan only, nothing submitted is executed, and a clean result means no known threats found, not a guarantee of safety.
 
-Free: 50 public GitHub scans a day in DM and 3 file scans a month. Group Admin Pro is 1,500 Telegram Stars/month per group; Builder is 3,000 Stars/month.
+Free: 10 public GitHub scans a day in DM and 3 file scans a month, plus a free `/sample` demo scan. Group Admin Pro is 1,500 Telegram Stars/month per group; Builder is 3,000 Stars/month with batch repo scanning and 1 included Group Pro seat.
